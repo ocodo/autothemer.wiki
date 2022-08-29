@@ -1,1 +1,3 @@
-Welcome to the autothemer wiki!
+# Autothemer Wiki
+
+### [[Palette SVG Templates]]
