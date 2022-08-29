@@ -1,2 +1,2 @@
-TODO - A place to keep alternative palette templates. 
+TODO - A place to link to alternative palette templates. 
 
